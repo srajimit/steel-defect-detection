@@ -1,0 +1,34 @@
+# Ignore Virtual Environment
+.venv/
+venv/
+env/
+
+# Ignore Python Cache
+**/__pycache__/
+*.pyc
+
+# Ignore large Model Weights ()
+models/*.pth
+
+# Ignore local experiment tracking
+mlruns/
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+
+# Ignore raw annotation files (XML, JSON, TXT)
+annotations/
+*.xml
+*.json
+*.csv
+*.txt
+labels/
+
+# Ignore local test folders and heavy data
+tests/test_folder/
+raw_annotations/
+data/

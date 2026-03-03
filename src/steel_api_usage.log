@@ -1,0 +1,9 @@
+2026-03-02 19:17:43,978 - INFO - using MLP layer as FFN
+2026-03-02 19:17:44,532 - INFO - Steel Defect Model loaded successfully.
+2026-03-02 19:19:08,080 - INFO - PREDICTION: File=fe2ed6b16.jpg | Result=Scratches | Conf=0.5239 | Time=0:00:00.355364
+2026-03-03 12:48:54,056 - INFO - using MLP layer as FFN
+2026-03-03 12:48:55,244 - INFO - Steel Defect Model loaded successfully.
+2026-03-03 12:53:49,960 - INFO - PREDICTION: File=ff4d29e0d.jpg | Result=Scratches | Conf=0.9216 | Time=0:00:00.367705
+2026-03-03 13:41:50,878 - INFO - using MLP layer as FFN
+2026-03-03 13:41:58,333 - INFO - Steel Defect Model loaded successfully.
+2026-03-03 13:43:55,894 - INFO - PREDICTION: File=ff57de822.jpg | Result=Scratches | Conf=0.8180 | Time=0:00:00.289683
